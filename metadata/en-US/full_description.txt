@@ -1,9 +1,9 @@
-A modern, privacy-first Android application that automatically replies to WhatsApp messages using Google Gemini AI.
+A modern, privacy-first Android application that automatically replies to incoming notification-bar chat messages across WhatsApp, Telegram, Signal, Messenger, Instagram, Discord, Slack, Google Messages, and any other installed app exposing RemoteInput inline replies using Google Gemini AI.
 
 Features:
-* Google Gemini AI: Context-aware responses that reply like a human rather than rigid keyword matching.
-* Customizable Personality Tones: Choose between Professional, Friendly, Chill, Witty, or write your own custom prompt.
-* Message Scheduler: Schedule messages to contacts with exact Android alarm triggers.
-* 100% Privacy & Zero Middleman: Direct connection from device to Google Gemini API using your personal API key.
-* Local SQLite Storage: Chat logs and rules remain entirely on your device in a local Room database.
-* Ban-Proof: Uses Android's native NotificationListenerService and RemoteInput APIs, avoiding unofficial WhatsApp reverse-engineering.
+* Per-App Toggles (All OFF by Default): Enable only the messaging and social apps you choose from 16 built-in presets plus a searchable installed-app picker and manual package-ID entry.
+* Google Gemini AI: Context-aware responses scoped per app ([WhatsApp] Alice vs. [Telegram] Alice) so threads never collide.
+* Customizable Personality Tones: Professional, Friendly, Chill, Witty, or your own custom prompt in a scrollable, IME-safe editor.
+* 100% Privacy & Zero Middleman: Direct connection from device to Google Gemini API using your own personal API key (zero bundled credentials).
+* Local SQLite Storage: Chat logs and tone rules remain strictly on your device in a local Room database.
+* Safe Native APIs: Uses Android's NotificationListenerService and RemoteInput APIs with WearableExtender fallback — no reverse-engineered app protocols.

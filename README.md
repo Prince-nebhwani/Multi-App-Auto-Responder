@@ -1,173 +1,122 @@
-# 🤖 WhatsApp Auto-Responder (AI-Powered)
+# 🤖 Multi-App Auto-Responder (AI-Powered)
 
-[![GitHub Release](https://img.shields.io/github/v/release/Prince-nebhwani/WhatsApp-Auto-Responder?color=25D366&logo=github&style=for-the-badge)](https://github.com/Prince-nebhwani/WhatsApp-Auto-Responder/releases/latest)
-[![Obtainium](https://img.shields.io/badge/Obtainium-Add%20App-007AFF?logo=android&logoColor=white&style=for-the-badge)](obtainium://app/https%3A%2F%2Fgithub.com%2FPrince-nebhwani%2FWhatsApp-Auto-Responder)
-[![Website](https://img.shields.io/badge/Website-Live%20Demo-25D366?logo=googlechrome&logoColor=white&style=for-the-badge)](https://prince-nebhwani.github.io/WhatsApp-Auto-Responder/)
-[![Android](https://img.shields.io/badge/Platform-Android%208.0%2B-3DDC84?logo=android&logoColor=white&style=for-the-badge)](https://github.com/Prince-nebhwani/WhatsApp-Auto-Responder/releases)
+[![GitHub Release](https://img.shields.io/github/v/release/Prince-nebhwani/Multi-App-Auto-Responder?color=25D366&logo=github&style=for-the-badge)](https://github.com/Prince-nebhwani/Multi-App-Auto-Responder/releases/latest)
+[![Obtainium](https://img.shields.io/badge/Obtainium-Add%20App-007AFF?logo=android&logoColor=white&style=for-the-badge)](obtainium://app/https%3A%2F%2Fgithub.com%2FPrince-nebhwani%2FMulti-App-Auto-Responder)
+[![Website](https://img.shields.io/badge/Website-Live%20Demo-25D366?logo=googlechrome&logoColor=white&style=for-the-badge)](https://prince-nebhwani.github.io/Multi-App-Auto-Responder/)
+[![Android](https://img.shields.io/badge/Platform-Android%207.0%2B-3DDC84?logo=android&logoColor=white&style=for-the-badge)](https://github.com/Prince-nebhwani/Multi-App-Auto-Responder/releases)
 [![AI Engine](https://img.shields.io/badge/AI%20Engine-Google%20Gemini-4285F4?logo=google&logoColor=white&style=for-the-badge)](https://ai.google.dev/)
 [![UI](https://img.shields.io/badge/UI-Jetpack%20Compose-4285F4?logo=jetpackcompose&logoColor=white&style=for-the-badge)](https://developer.android.com/jetpack/compose)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](LICENSE)
 
-A modern, privacy-first Android application that automatically replies to WhatsApp messages using **Google Gemini AI**. Customize personality tones and automate your communication without sacrificing privacy or paying monthly subscription fees.
+A modern, privacy-first Android application that automatically replies to incoming notification-bar chat messages across **WhatsApp, Telegram, Signal, Messenger, Instagram, Discord, Slack, Google Messages, and more** using **Google Gemini AI**. Every app is **OFF by default** until you explicitly enable it in **Target Apps**.
 
 ---
 
-### 🌐 [**Visit Official Landing Page**](https://prince-nebhwani.github.io/WhatsApp-Auto-Responder/) &nbsp;|&nbsp; 📥 [**Download Latest APK (v1.0.0)**](https://github.com/Prince-nebhwani/WhatsApp-Auto-Responder/releases/download/v1.0.0/WhatsApp-Auto-Responder.apk) &nbsp;|&nbsp; 📲 [**Add to Obtainium**](obtainium://app/https%3A%2F%2Fgithub.com%2FPrince-nebhwani%2FWhatsApp-Auto-Responder)
-*Direct download • Verified Build • Size: ~18.8 MB • Works on Android 8.0+*
+### 🌐 [**Visit Official Landing Page**](https://prince-nebhwani.github.io/Multi-App-Auto-Responder/) &nbsp;|&nbsp; 📥 [**Download Latest APK (v1.0.0)**](https://github.com/Prince-nebhwani/Multi-App-Auto-Responder/releases/download/v1.0.0/Multi-App-Auto-Responder.apk) &nbsp;|&nbsp; 📲 [**Add to Obtainium**](obtainium://app/https%3A%2F%2Fgithub.com%2FPrince-nebhwani%2FMulti-App-Auto-Responder)
+*Direct download • Verified Build • Size: ~18.84 MiB • Upgrades cleanly from v1.0.0 (same package ID & signing key)*
 
 ---
 
 ## ✨ Features
 
-- **🧠 Google Gemini AI Replies:** Unlike standard auto-responders that use rigid keyword matching or regex, this app analyzes conversational context and crafts human-like, helpful responses.
-- **🔑 In-App Gemini API Key Manager:** Tap the dashboard card to paste or enter your free Google Gemini API key with one-tap clipboard paste.
-- **🎭 Customizable Personality & Tones:** Choose how your auto-responder speaks or write your own custom prompt:
+- **📱 Multi-App Per-App Toggles (All OFF by Default):** Choose the exact messaging and social apps allowed to trigger auto-replies from the always-visible **Target Apps** row on the dashboard — includes **16 verified `RemoteInput` presets** plus a searchable **Installed Apps** picker and manual package-ID fallback.
+- **🧠 Google Gemini AI Replies:** Context-aware, human-like replies tailored to each conversation — scoped per app (`[WhatsApp] Alice`, `[Telegram] Alice`) so contacts on different platforms never collide.
+- **🔑 In-App Gemini API Key Manager (BYOK):** Paste your own free Google Gemini API key directly in the app. Zero hardcoded developer keys, zero middleman servers.
+- **🎭 Customizable Personality & Tones:**
   - **Professional & Direct:** Polite, articulate, and business-ready.
   - **Friendly & Warm:** Enthusiastic, welcoming, and emoji-friendly.
   - **Chill & Casual:** Relaxed, lowercase, natural conversational flow.
   - **Witty & Sarcastic:** Fun, clever, and playful banter.
-  - **Custom System Prompt:** Fully configure your own AI persona and instructions.
-- **⚡ Native Notification Action Interception:** Uses Android's official `NotificationListenerService` and notification action replies (the same mechanism used by Wear OS smartwatches and Android Auto).
-- **🎨 Modern Material 3 UI:** Clean, responsive user interface built 100% with Jetpack Compose.
-- **🛡️ 100% Local & Privacy-First:** No middleman backend, no tracking, and no external analytics.
+  - **Custom System Prompt:** Fully scrollable, IME-safe dialog and expandable chatbot settings.
+- **⚡ Native `RemoteInput` Inline Reply Interception:** Uses Android's official `NotificationListenerService` + `Notification.Action` / `WearableExtender` `RemoteInput` APIs (same mechanism as Wear OS and Android Auto).
+- **🛡️ 100% Local & Privacy-First:** Prompt-injection-hardened system instructions, `android:allowBackup="false"`, and local Room SQLite storage.
 
 ---
 
-## 🥊 Why This App? (Comparison with Alternatives)
+## ✅ Supported Messaging & Social Apps (`RemoteInput` Presets)
 
-| Feature / Aspect | **This App (FOSS)** | Commercial Play Store Apps | Python / Web Scraper Bots |
-| :--- | :--- | :--- | :--- |
-| **Cost** | **100% Free forever** (BYOK Gemini API) | Paid subscription ($5–$15/mo) | Free, but requires 24/7 VPS hosting |
-| **WhatsApp Ban Risk** | **0% Risk** (Uses official Android notification API) | 0% Risk (Uses same notification API) | **High Risk** (Scrapers get banned by WhatsApp) |
-| **Privacy & Security** | **100% On-device Room DB**, No trackers | Closed-source, ads, unknown data harvesting | Depends on self-hosted script |
-| **Setup Difficulty** | Install APK & paste Gemini API key | Install app, pay paywall | Complex (Node/Python, Docker, headless Chrome) |
-| **Smartwatch Emulation** | Handled natively via `RemoteInput` | Supported | Unsupported |
+All apps default to **OFF** on fresh install and upgrade. Enable only the apps you want inside **Target Apps**:
 
----
+| # | App | Package ID | Inline Reply Support |
+|---|---|---|---|
+| 1 | **WhatsApp** | `com.whatsapp` | Verified (`MessagingStyle` + `RemoteInput`) |
+| 2 | **WhatsApp Business** | `com.whatsapp.w4b` | Verified (`MessagingStyle` + `RemoteInput`) |
+| 3 | **Telegram** | `org.telegram.messenger` | Verified (private & group chats) |
+| 4 | **Telegram (Direct / Web APK)** | `org.telegram.messenger.web` | Verified (official direct APK) |
+| 5 | **Signal** | `org.thoughtcrime.securesms` | Verified (when previews are enabled) |
+| 6 | **Facebook Messenger** | `com.facebook.orca` | Verified (1:1 & group chats) |
+| 7 | **Instagram** | `com.instagram.android` | Verified (DMs; non-DM alerts ignored) |
+| 8 | **Discord** | `com.discord` | Verified (DMs & channel mentions) |
+| 9 | **Slack** | `com.Slack` | Verified (DMs & channel mentions) |
+| 10 | **Google Messages (SMS/RCS)** | `com.google.android.apps.messaging` | Verified (SMS/MMS/RCS) |
+| 11 | **Microsoft Teams** | `com.microsoft.teams` | Verified (chats & channels) |
+| 12 | **Viber** | `com.viber.voip` | Verified (chat notifications) |
+| 13 | **LINE** | `jp.naver.line.android` | Verified (quick-reply action) |
+| 14 | **KakaoTalk** | `com.kakao.talk` | Verified (when reply preview is enabled) |
+| 15 | **Snapchat** | `com.snapchat.android` | Conditional (chat alerts with `RemoteInput`) |
+| 16 | **X (Twitter)** | `com.twitter.android` | Conditional (DMs/mentions with `RemoteInput`) |
 
-## 🛡️ Privacy & Transparency: Why You Can Trust This App
-
-Security and transparency are essential when dealing with messaging applications. Here is an honest breakdown of how this application works:
-
-### 1. Zero Middleman Servers
-This app does **NOT** route your messages through any third-party server or developer-owned backend. When an auto-reply is generated, your device communicates **directly and securely** with Google's official Gemini API endpoints (`generativelanguage.googleapis.com`) using your personal API key.
-
-### 2. Bring Your Own Key (BYOK)
-You supply your own free Google Gemini API key from [Google AI Studio](https://aistudio.google.com/app/apikey). Your key is stored securely in encrypted local Android application storage and is never transmitted anywhere else.
-
-### 3. All Data Stored Locally
-All reply logs, conversation history, and custom tone definitions are stored strictly inside a local SQLite database (powered by Android Jetpack Room) on your physical device:
-- `personality_tones`
-- `whatsapp_messages`
-
-Uninstalling or clearing app data wipes everything instantly.
-
-### 4. Transparent Permissions Breakdown
-
-| Permission | Android ID | Why It Is Needed |
-|---|---|---|
-| **Notification Access** | `BIND_NOTIFICATION_LISTENER_SERVICE` | Required to detect incoming notifications from WhatsApp and send inline replies via the notification's `RemoteInput` action. Does not read or store notifications from other apps. |
-| **Post Notifications** | `POST_NOTIFICATIONS` | (Android 13+) Required to display active background service status and notification alerts. |
-| **Internet Access** | `INTERNET` & `ACCESS_NETWORK_STATE` | Required exclusively to send prompts to Google's official Gemini API and receive generated responses. |
+> **Other Installed Apps:** Tap **Pick Installed App...** inside **Target Apps** to search any other app on your device (e.g., Element, Beeper, Threema, Textra, Samsung Messages, WeChat) or add a package ID manually. Notifications without an inline `RemoteInput` reply action are safely ignored.
 
 ---
 
 ## 🔒 Cryptographic Integrity & Checksums
 
-To verify that your downloaded file has not been altered or tampered with, compare its cryptographic hashes against the official release:
-
-- **Filename:** `WhatsApp-Auto-Responder.apk`
-- **Package Name:** `com.aistudio.whatsappautoresponder.zkympl`
-- **Version:** `1.0.0` — *Official Release*
-- **File Size:** `19,703,175 bytes (18.79 MiB)`
+- **Filename:** `Multi-App-Auto-Responder.apk`
+- **Package Name:** `com.aistudio.whatsappautoresponder.zkympl` *(preserved for seamless `v1.0.0` upgrades)*
+- **Version:** `1.0.0` — *Official Multi-App Release*
+- **File Size:** `19,751,318 bytes (18.84 MiB)`
+- **Signer Cert SHA-256:** `5cbbd54ee4144faa7ea3455b4f61e215ef880c80a597843c3ce8c99e180075c5` (APK Signature Scheme v2 & v3, 4096-byte page-aligned `.so` libraries)
 
 | Hash Algorithm | Checksum |
 |---|---|
-| **SHA-256** | `ad629fef2207f095c41077ae8e54d0426c87851ff46c27d51ff28fa3502903db` |
-| **SHA-1** | `ea3d22e5ebbd9f65bdc813ffd4edef98522ec338` |
-| **MD5** | `fc75574b2e7731a7e4c073da21c53cfa` |
-
-### 🛡️ Security & Architecture
-- **Prompt Injection Defense:** Hardened AI system instruction to explicitly reject adversarial override commands inside incoming messages.
-- **Privacy First:** Zero hardcoded credentials or middleman servers. All chat logs and configuration remain on your local device.
-- **ADB Backup Disabled:** `android:allowBackup="false"` prevents unauthorized data extractions via USB debugging.
-- **Signed & Verified:** Signed with official APK Signature Scheme v2 & v3 with 4-byte zip alignment.
+| **SHA-256** | `304930a35bc60196502c068fd0bca5a59a816ad60a80299abc05cc357b848fb3` |
+| **SHA-1** | `23646ab546997ad20b047252fb6939687a6c1553` |
+| **MD5** | `ef63c87b55384eb73eb52d2a8aa75220` |
 
 ### How to Verify Checksum
 
-#### On Linux / macOS:
 ```bash
-sha256sum WhatsApp-Auto-Responder.apk
-# Expected output: ad629fef2207f095c41077ae8e54d0426c87851ff46c27d51ff28fa3502903db
+# Linux / macOS
+sha256sum Multi-App-Auto-Responder.apk
+# Expected: 304930a35bc60196502c068fd0bca5a59a816ad60a80299abc05cc357b848fb3
 ```
 
-#### On Windows (PowerShell):
 ```powershell
-Get-FileHash .\WhatsApp-Auto-Responder.apk -Algorithm SHA256
+# Windows (PowerShell)
+Get-FileHash .\Multi-App-Auto-Responder.apk -Algorithm SHA256
 ```
 
 ---
 
 ## 🚀 Quick Setup Guide
 
-### Step 1: Download & Install
-1. Download [`WhatsApp-Auto-Responder.apk`](https://github.com/Prince-nebhwani/WhatsApp-Auto-Responder/releases/download/v1.0.0/WhatsApp-Auto-Responder.apk) on your Android device.
-2. Tap the downloaded file $\rightarrow$ tap **Install**.
-3. *(If updating from an earlier test build, uninstall the previous version first).*
-
-### Step 2: Grant Notification Access (Android 13 / 14 / 15)
-1. Open the app and tap **Enable Notification Access**.
-2. **If Android says "Restricted setting":**
-   * Go to phone **Settings $\rightarrow$ Apps $\rightarrow$ WhatsApp Auto-Responder**.
-   * Tap the **three dots (⋮)** in the top-right corner.
-   * Tap **Allow restricted settings** and enter your PIN/fingerprint.
-   * Return to Notification Access and toggle it **ON**.
-
-### Step 3: Configure Your Free Gemini API Key
-1. Go to **[Google AI Studio](https://aistudio.google.com/app/apikey)** and click **Create API Key** (it is 100% free).
-2. Open the app and tap the yellow **🔑 Gemini API Key** card on the dashboard.
-3. Tap **📋 Paste from Clipboard** (or paste manually) $\rightarrow$ tap **Save**.
-4. Your key is stored securely in local device storage and AI auto-replies are instantly activated!
-
-### Step 4: Choose Your Tone & Turn On!
-1. Select your preferred reply persona (e.g., *Professional*, *Friendly*, *Casual*, or create your own).
-2. Toggle **Auto-Responder ON**.
-3. You're all set! Incoming WhatsApp messages will now receive intelligent, automated replies.
+1. **Download & Install:** Download [`Multi-App-Auto-Responder.apk`](https://github.com/Prince-nebhwani/Multi-App-Auto-Responder/releases/download/v1.0.0/Multi-App-Auto-Responder.apk) and install it (upgrades directly over the previous `v1.0.0` build).
+2. **Grant Notification Access (Android 13/14/15):** Enable Notification Access. If Android shows *"Restricted setting"*, open phone **Settings → Apps → Multi-App Auto-Responder → ⋮ → Allow restricted settings**, then toggle Notification Access ON.
+3. **Add Your Free Gemini API Key:** Create a key at [Google AI Studio](https://aistudio.google.com/app/apikey), tap the **Gemini API Key** card inside the app, paste, and save. Your key stays in local app storage only.
+4. **Enable Your Target Apps:** Tap **Target Apps** inside the Automation Engine card and toggle ON only the apps you want (all apps start **OFF** by default).
+5. **Disable Battery Optimization:** Set **Battery → Unrestricted** (and enable **Autostart** on Xiaomi/Vivo/Oppo devices) for uninterrupted background replies.
 
 ---
 
-## 🔋 Battery Optimization & Reliability Tips
+## 🛡️ Privacy & Security Architecture
 
-Modern Android OEM skins (MIUI/HyperOS, ColorOS, OxygenOS, OneUI) aggressively kill background services. To ensure uninterrupted auto-replies:
-
-1. **Disable Battery Optimization:** Go to `Settings` → `Apps` → `WhatsApp Auto-Responder` → `Battery` → Select **Unrestricted** / **Don't Optimize**.
-2. **Enable Autostart (Xiaomi / Vivo / Oppo):** Enable **Autostart** in app permissions.
-3. **Lock App in Recent Tasks:** Open Recent Apps, long press or swipe down on WhatsApp Auto-Responder, and tap the **Lock** icon.
-
----
-
-## ❓ Frequently Asked Questions (FAQ)
-
-### Can this get my WhatsApp account banned?
-**No.** Unofficial WhatsApp bots that reverse-engineer the WhatsApp web protocol or modify the WhatsApp APK risk account bans. In contrast, this app **does not modify WhatsApp or connect to WhatsApp servers**. It operates entirely via Android's official system notification action API (`RemoteInput`), functioning identically to how Android Auto or a Galaxy Watch sends a quick reply.
-
-### Does it work with WhatsApp Business?
-**Yes.** As long as WhatsApp or WhatsApp Business posts standard Android notification alerts with reply actions, the listener service will detect and respond to them.
-
-### What if I don't want to reply to every message?
-You can pause the responder anytime from the main dashboard toggle or configure specific schedules.
+- **Zero Middleman Servers:** Your device calls `generativelanguage.googleapis.com` directly using your personal API key.
+- **Zero Bundled Secrets:** No developer API keys, tokens, or credentials exist anywhere in the APK or repository.
+- **Prompt Injection Defense:** Hardened system prompt instructs Gemini to ignore adversarial overrides inside incoming notifications.
+- **Per-App Scoping:** Senders are stored as `[App Name] Sender` inside the local Room database, isolating conversation history and loop protection per app.
+- **ADB Backup Disabled:** `android:allowBackup="false"`.
 
 ---
 
-## 👨‍💻 Author & Maintainer
+## 👨‍💻 Author & Companion AI Agent Skill
 
-**Prince Nebhwani**
-- GitHub: [@Prince-nebhwani](https://github.com/Prince-nebhwani)
-- Project: [WhatsApp-Auto-Responder](https://github.com/Prince-nebhwani/WhatsApp-Auto-Responder)
+**Prince Nebhwani** — [@Prince-nebhwani](https://github.com/Prince-nebhwani)
+- **Android App:** [Multi-App-Auto-Responder](https://github.com/Prince-nebhwani/Multi-App-Auto-Responder)
+- **AI Agent Skill (Claude Code / Cursor / Codex / Agensi):** [multi-app-auto-responder-skill](https://github.com/Prince-nebhwani/multi-app-auto-responder-skill)
 
 ---
 
 ## 📄 License
 
-This project is licensed under the [MIT License](LICENSE) — free for personal and open-source use.
-Copyright (c) 2026 Prince Nebhwani. All rights reserved.
+Licensed under the [MIT License](LICENSE). Copyright (c) 2026 Prince Nebhwani.

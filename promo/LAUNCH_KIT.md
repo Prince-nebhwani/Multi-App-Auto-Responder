@@ -5,16 +5,16 @@ Copy-paste-ready posts, threads, and directory submission guides to drive organi
 ---
 
 ## 📌 Links to Share
-- **Landing Page (GitHub Pages):** `https://prince-nebhwani.github.io/WhatsApp-Auto-Responder/`
-- **GitHub Repository:** `https://github.com/Prince-nebhwani/WhatsApp-Auto-Responder`
-- **Direct APK Download:** `https://github.com/Prince-nebhwani/WhatsApp-Auto-Responder/releases/download/v1.0.0/WhatsApp-Auto-Responder.apk`
+- **Landing Page (GitHub Pages):** `https://prince-nebhwani.github.io/Multi-App-Auto-Responder/`
+- **GitHub Repository:** `https://github.com/Prince-nebhwani/Multi-App-Auto-Responder`
+- **Direct APK Download:** `https://github.com/Prince-nebhwani/Multi-App-Auto-Responder/releases/download/v1.0.0/Multi-App-Auto-Responder.apk`
 
 ---
 
 ## 1. Reddit Promotion Strategy
 
 ### Post 1: For `r/androidapps` (Post on Friday or weekend)
-**Title:** `I built a free WhatsApp Auto-Responder powered by Google Gemini AI (No subscriptions, runs locally via native Android APIs)`
+**Title:** `I built a free Multi-App Auto-Responder powered by Google Gemini AI (No subscriptions, runs locally via native Android APIs)`
 
 **Body:**
 ```markdown
@@ -22,7 +22,7 @@ Hey r/androidapps!
 
 Most WhatsApp auto-reply apps on the Play Store either cost $5-$10/month, spam ads, rely on basic keyword matching ("hi" -> "hello"), or risk getting your account banned by reverse-engineering WhatsApp Web.
 
-I wanted something intelligent, private, and free, so I built **WhatsApp Auto-Responder** with Jetpack Compose:
+I wanted something intelligent, private, and free, so I built **Multi-App Auto-Responder** with Jetpack Compose:
 
 ✨ **What makes it different:**
 - **Google Gemini AI Integration:** Understands context and replies naturally like a real human.
@@ -32,8 +32,8 @@ I wanted something intelligent, private, and free, so I built **WhatsApp Auto-Re
 - **Safe from Bans:** Operates using Android's native Notification Listener and RemoteInput action API (the exact same mechanism smartwatches and Android Auto use).
 
 The APK is free and open-source under the MIT license:
-- **Landing Page:** https://prince-nebhwani.github.io/WhatsApp-Auto-Responder/
-- **GitHub Repo & APK:** https://github.com/Prince-nebhwani/WhatsApp-Auto-Responder
+- **Landing Page:** https://prince-nebhwani.github.io/Multi-App-Auto-Responder/
+- **GitHub Repo & APK:** https://github.com/Prince-nebhwani/Multi-App-Auto-Responder
 
 Would love your feedback, bug reports, and ideas for new features!
 ```
@@ -41,13 +41,13 @@ Would love your feedback, bug reports, and ideas for new features!
 ---
 
 ### Post 2: For `r/SideProject` & `r/indiehackers`
-**Title:** `Show SideProject: Free, local WhatsApp auto-responder with Gemini AI & Jetpack Compose`
+**Title:** `Show SideProject: Free, local multi-app notification auto-responder with Gemini AI & Jetpack Compose`
 
 **Body:**
 ```markdown
 Hey everyone!
 
-I recently completed building an open-source Android app: **WhatsApp Auto-Responder**.
+I recently completed building an open-source Android app: **Multi-App Auto-Responder**.
 
 ### Why I built it:
 Every popular auto-responder app charges a monthly subscription and only does rigid keyword regex matching. I wanted an auto-responder that actually understands what people are asking—whether it's a client asking about pricing or a friend asking what I'm up to.
@@ -59,8 +59,8 @@ Every popular auto-responder app charges a monthly subscription and only does ri
 - **Service:** Android NotificationListenerService with RemoteInput inline replies
 
 Check out the live landing page and GitHub repo here:
-- Web: https://prince-nebhwani.github.io/WhatsApp-Auto-Responder/
-- GitHub: https://github.com/Prince-nebhwani/WhatsApp-Auto-Responder
+- Web: https://prince-nebhwani.github.io/Multi-App-Auto-Responder/
+- GitHub: https://github.com/Prince-nebhwani/Multi-App-Auto-Responder
 
 Any questions on the implementation or feedback on the APK? Happy to answer!
 ```
@@ -68,14 +68,14 @@ Any questions on the implementation or feedback on the APK? Happy to answer!
 ---
 
 ### Post 3: For `r/fossdroid` & `r/privacy`
-**Title:** `[FOSS] WhatsApp Auto-Responder with Google Gemini AI — Local storage, zero middleman servers`
+**Title:** `[FOSS] Multi-App Auto-Responder with Google Gemini AI — Local storage, zero middleman servers`
 
 **Body:**
 ```markdown
 Hi all!
 
 For those looking for an open-source auto-responder for WhatsApp:
-I've open-sourced **WhatsApp Auto-Responder** (MIT License).
+I've open-sourced **Multi-App Auto-Responder** (MIT License).
 
 ### Privacy & Security Highlights:
 - **No intermediary backend:** Connects directly from your device to `generativelanguage.googleapis.com` via your own Gemini API key.
@@ -83,7 +83,7 @@ I've open-sourced **WhatsApp Auto-Responder** (MIT License).
 - **Permissions transparency:** Only requests `BIND_NOTIFICATION_LISTENER_SERVICE` (to reply to WhatsApp notifications) and `INTERNET` (for Gemini API calls). No contacts read permission, no storage scanning.
 - **Cryptographic Hashes:** Release APK SHA-256 is published directly in the README for verification.
 
-Repo & Releases: https://github.com/Prince-nebhwani/WhatsApp-Auto-Responder
+Repo & Releases: https://github.com/Prince-nebhwani/Multi-App-Auto-Responder
 ```
 
 ---
@@ -91,7 +91,7 @@ Repo & Releases: https://github.com/Prince-nebhwani/WhatsApp-Auto-Responder
 ## 2. Twitter / X Viral Launch Thread
 
 **Tweet 1 (Hook):**
-> Most WhatsApp auto-responders charge \$10/month and use rigid keyword matching from 2012.
+> Most multi-app notification auto-responders charge \$10/month and use rigid keyword matching from 2012.
 >
 > So I built a 100% free, privacy-first Android app powered by Google Gemini AI. 🤖✨
 >
@@ -124,8 +124,8 @@ Repo & Releases: https://github.com/Prince-nebhwani/WhatsApp-Auto-Responder
 **Tweet 5 (CTA & Link):**
 > 4/ Download the APK & star the repo on GitHub:
 >
-> 🌐 Landing Page: https://prince-nebhwani.github.io/WhatsApp-Auto-Responder/
-> 📦 GitHub & APK: https://github.com/Prince-nebhwani/WhatsApp-Auto-Responder
+> 🌐 Landing Page: https://prince-nebhwani.github.io/Multi-App-Auto-Responder/
+> 📦 GitHub & APK: https://github.com/Prince-nebhwani/Multi-App-Auto-Responder
 >
 > Retweet to share with someone who needs auto-replies! 🔁
 
@@ -136,9 +136,9 @@ Repo & Releases: https://github.com/Prince-nebhwani/WhatsApp-Auto-Responder
 ### 1. IzzyOnDroid (F-Droid Third-Party Repo)
 - **URL:** https://gitlab.com/IzzyOnDroid/repo/-/issues
 - **Steps:** Click "New Issue", select the "Inclusion Request" template, and submit:
-  - App Name: WhatsApp Auto-Responder
+  - App Name: Multi-App Auto-Responder
   - Package ID: `com.aistudio.whatsappautoresponder.zkympl`
-  - GitHub Repo: `https://github.com/Prince-nebhwani/WhatsApp-Auto-Responder`
+  - GitHub Repo: `https://github.com/Prince-nebhwani/Multi-App-Auto-Responder`
   - License: MIT
   - Release Tag: `v1.0.0`
 
@@ -148,6 +148,6 @@ Repo & Releases: https://github.com/Prince-nebhwani/WhatsApp-Auto-Responder
 - **Cost:** Free & Open Source
 
 ### 3. Product Hunt
-- **Name:** WhatsApp Auto-Responder
+- **Name:** Multi-App Auto-Responder
 - **Tagline:** Smart, privacy-first WhatsApp auto-replies powered by Gemini AI
 - **Category:** Artificial Intelligence, Productivity, Android

@@ -1,5 +1,5 @@
 name: 🐛 Bug Report
-description: File a bug report to help us improve WhatsApp Auto-Responder
+description: File a bug report to help us improve Multi-App Auto-Responder
 labels: ["bug"]
 body:
   - type: markdown

@@ -1,12 +1,12 @@
 name: 💡 Feature Request
-description: Suggest an idea or enhancement for WhatsApp Auto-Responder
+description: Suggest an idea or enhancement for Multi-App Auto-Responder
 labels: ["enhancement"]
 body:
   - type: textarea
     id: feature
     attributes:
       label: Feature Description
-      placeholder: What feature would you like to see added? (e.g. Telegram/Signal support, new personality tones, contact blacklist)
+      placeholder: e.g., new messaging app preset, per-contact allowlist, new personality tone
     validations:
       required: true
   - type: textarea

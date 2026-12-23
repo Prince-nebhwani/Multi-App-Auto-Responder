@@ -75,6 +75,8 @@ public final class WhatsAppNotificationListener extends NotificationListenerServ
         SharedPreferences sharedPreferences = getApplicationContext().getSharedPreferences(PREFS_NAME, 0);
         Intrinsics.checkNotNullExpressionValue(sharedPreferences, "getSharedPreferences(...)");
         this.prefs = sharedPreferences;
+        // Pre-warm API key cache when Android restarts listener in the background
+        com.example.api.ApiKeyManager.getApiKey(getApplicationContext());
     }
 
     @Override // android.service.notification.NotificationListenerService, android.app.Service

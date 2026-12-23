@@ -1,1 +1,1 @@
-Smart WhatsApp auto-responder powered by Google Gemini AI with customizable personality tones.
+Smart multi-app notification auto-responder powered by Google Gemini AI with per-app toggles (all off by default).
